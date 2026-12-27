@@ -766,12 +766,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--wine);outline-offse
 .rd-step .n{font-family:var(--script);font-weight:700;font-size:2.2rem;line-height:1;color:var(--wine)}
 .rd-step h3{font-family:var(--serif);font-weight:700;font-size:1.18rem;margin:8px 0 8px;line-height:1.2}
 .rd-step p{margin:0;color:var(--muted);font-size:.95rem}
-#timeline{background:#FBE9F0;border-top:2px solid var(--ink)}
-.tl{border-top:2px solid var(--ink);margin-top:8px}
-.tl>div{display:grid;grid-template-columns:220px 1fr;gap:32px;padding:28px 10px;border-bottom:2px dashed var(--line);align-items:baseline}
-.tl h3{font-family:var(--serif);font-weight:700;font-size:1.45rem;margin:0;color:var(--burgundy-deep)}
-.tl h3 span{display:block;font-family:var(--caps);font-size:.76rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--wine);margin-top:5px}
-.tl p{margin:0;color:var(--muted);max-width:62ch}
 .routes{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:10px}
 .route{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:30px 30px 26px;box-shadow:6px 6px 0 var(--baby);display:flex;flex-direction:column}
 .route:nth-child(even){box-shadow:6px 6px 0 #F2B9CF}
@@ -799,7 +793,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--wine);outline-offse
 @media(max-width:640px){.getty-list{grid-template-columns:1fr}}
 .press-card .go{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:11px 22px;border:2px solid var(--ink);border-radius:999px;background:var(--sand-soft);color:var(--ink);text-decoration:none;font-family:var(--caps);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;box-shadow:3px 3px 0 var(--ink);margin-top:8px}
 @media(max-width:980px){.rd-grid{grid-template-columns:repeat(2,1fr)}.ecosystem{grid-template-columns:1fr}.story-grid{grid-template-columns:1fr;gap:40px}}
-@media(max-width:640px){.routes,.press-cards{grid-template-columns:1fr}.rd-grid{grid-template-columns:1fr}.tl>div{grid-template-columns:1fr;gap:8px;padding:24px 2px}.route{padding:26px 22px}.press-card{padding:26px 22px}.story-photo{aspect-ratio:4/5}}
+@media(max-width:640px){.routes,.press-cards{grid-template-columns:1fr}.rd-grid{grid-template-columns:1fr}.route{padding:26px 22px}.press-card{padding:26px 22px}.story-photo{aspect-ratio:4/5}}
 
 .cases{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:10px}
 .case{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:30px;box-shadow:6px 6px 0 var(--baby)}
@@ -839,6 +833,24 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--wine);outline-offse
 .venture-timeline .yr{font-family:var(--script);font-weight:700;font-size:1.6rem;line-height:1;color:var(--pink);white-space:nowrap}
 .venture-timeline strong{color:#fff;font-weight:600}
 @media(max-width:560px){.venture-timeline li{grid-template-columns:82px minmax(0,1fr);gap:12px}.venture-timeline .yr{font-size:1.4rem}}
+
+/* LinkedIn pointer — full professional history lives there, not as a resume here */
+.linkedin-pointer{background:#FBE9F0;border-top:2px solid var(--ink);padding:64px 0}
+.linkedin-pointer .wrap{display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center}
+.linkedin-pointer .eyebrow{margin-bottom:14px}
+.linkedin-pointer h2{font-size:clamp(2rem,4.4vw,3.2rem);margin-bottom:12px}
+.linkedin-pointer p{margin:0;color:var(--muted);max-width:56ch;font-size:1.05rem}
+.linkedin-pointer p strong{color:var(--ink)}
+@media(max-width:760px){.linkedin-pointer{padding:48px 0}.linkedin-pointer .wrap{grid-template-columns:1fr;gap:26px}}
+
+/* Expertise — capabilities she brings now, not a chronology */
+#expertise{background:var(--sand-soft);border-top:2px solid var(--ink)}
+#expertise .lede{margin-bottom:40px}
+#expertise .row:nth-child(5):hover{background:var(--blush-soft)}
+#expertise .row:nth-child(6):hover{background:#fff}
+#expertise .row:nth-child(5) .num{color:var(--burgundy);transform:rotate(-3deg)}
+#expertise .row:nth-child(6) .num{color:var(--wine);transform:rotate(3deg)}
+#expertise .row h3{color:var(--burgundy-deep)}
 </style>
 </head>
 <body id="top">
@@ -849,7 +861,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--wine);outline-offse
 </div></div>
 <nav><div class="wrap">
   <a class="brand" href="#top">Brooke <em>Barrows</em><i>.</i></a>
-  <div class="navlinks"><a href="#ventures">Ventures</a><a href="#about">About</a><a href="#selected-work">Selected Work</a><a href="#work-with-me">Work With Me</a><a href="/modeling/">Modeling</a><a href="#press">Press</a><a href="#contact">Contact</a></div>
+  <div class="navlinks"><a href="#ventures">Ventures</a><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#selected-work">Selected Work</a><a href="#work-with-me">Work With Me</a><a href="/modeling/">Modeling</a><a href="#press">Press</a><a href="#contact">Contact</a></div>
 </div></nav>
 
 <header class="hero"><div class="wrap scrap">
@@ -1021,18 +1033,27 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--wine);outline-offse
   </div>
 </div></section>
 
-<section id="timeline" class="sparkles"><div class="wrap">
+<section id="expertise" class="sparkles"><div class="wrap">
   <p class="eyebrow">Expertise</p>
   <h2>Expertise, <em>in practice.</em></h2>
-  <p class="lede">Product development, creative concepting, marketing and PR, a clinical dermatology background, and modeling and media credibility &mdash; <strong>combined in one founder.</strong></p>
-  <div class="tl">
-    <div><h3>Product development<span>Founder &middot; CODE &amp; PopFormula</span></h3><p>Developing two companies of my own &mdash; CODE in beauty and skin technology and PopFormula in gourmet popcorn &mdash; from founder insight and product vision through positioning and the world built around each brand. Both are in development.</p></div>
-    <div><h3>Creative concepting &amp; direction<span>Campaigns &amp; visual stories</span></h3><p>I birth the whole concept of a shoot, ad, or campaign &mdash; relatable, layered stories with a point of view, backed by marketing research so the work helps the company sell.</p></div>
-    <div><h3>Marketing &amp; PR<span>Brand &amp; consumer strategy</span></h3><p>Marketing work across food, flavor, and snack brands, including Spiceology and PhatSnax &mdash; how a product with a point of view gets discovered, remembered, and bought.</p></div>
-    <div><h3>Dermatology background<span>Clinical experience</span></h3><p>Experience as a dermatology medical assistant &mdash; working with skin and patients up close. That clinical grounding informs how I approach beauty, skin technology, and the consumer on the other side of a product.</p></div>
-    <div><h3>Modeling &amp; media<span>On camera &middot; Dorothy Combs Models</span></h3><p>Editorial, beauty, fashion, and commercial modeling, television and media appearances, and an audience of 500K+ &mdash; distribution and on-camera credibility built around layered, character-driven creative work.</p></div>
-    <div><h3>Independent creator business<span>Audience &amp; distribution</span></h3><p>A career across modeling, brand partnerships, and multimedia creative work, with an audience relationship I own &mdash; and now, companies built to own as well.</p></div>
+  <p class="lede">What I bring to my ventures and to partners: <strong>the capabilities behind the work</strong>, applied to what&rsquo;s being built now.</p>
+  <div class="rows">
+    <div class="row"><span class="num" aria-hidden="true">01</span><h3>Product development</h3><p>From spotting the gap to shaping the product, its positioning, and the world around it &mdash; the thinking now driving CODE and PopFormula, both in development.</p></div>
+    <div class="row"><span class="num" aria-hidden="true">02</span><h3>Creative direction &amp; concepting</h3><p>I birth the whole concept of a shoot, ad, or campaign: relatable, layered stories with a point of view, made to be remembered rather than scrolled past.</p></div>
+    <div class="row"><span class="num" aria-hidden="true">03</span><h3>Marketing &amp; PR</h3><p>Positioning, launch thinking, and audience insight, backed by extensive marketing research &mdash; creative ideas built to help a company actually sell.</p></div>
+    <div class="row"><span class="num" aria-hidden="true">04</span><h3>Dermatology background</h3><p>Clinical experience as a dermatology medical assistant grounds how I think about skin, beauty, and the person on the other side of a product.</p></div>
+    <div class="row"><span class="num" aria-hidden="true">05</span><h3>Modeling &amp; media</h3><p>Editorial, beauty, and commercial work in front of the camera, plus press and speaking &mdash; a firsthand feel for desire, image, and distribution.</p></div>
+    <div class="row"><span class="num" aria-hidden="true">06</span><h3>Creator business</h3><p>Building and monetizing an audience of 500K+ through partnerships and content &mdash; and turning that attention into distribution and commercial value.</p></div>
   </div>
+</div></section>
+
+<section id="linkedin" class="linkedin-pointer sparkles" aria-label="Full professional history on LinkedIn"><div class="wrap">
+  <div>
+    <p class="eyebrow">Professional History</p>
+    <h2>Full history, <em>on LinkedIn.</em></h2>
+    <p>This site is about <strong>what I&rsquo;m building now</strong> &mdash; the ventures, the work, and the ideas. For the full professional history, find me on LinkedIn.</p>
+  </div>
+  <a class="btn primary" href="https://linkedin.com/in/brookebarrows" target="_blank" rel="noopener">Full professional history on LinkedIn <span class="arr">&nearr;</span></a>
 </div></section>
 
 <section id="selected-work" class="work-band"><div class="wrap">
