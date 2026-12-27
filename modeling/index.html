@@ -221,7 +221,7 @@ footer{padding:30px 0 44px}
 html,body{overflow-x:hidden}
 body{background:
  radial-gradient(circle at 12% 8%,rgba(239,204,209,.55),transparent 32%),
- repeating-conic-gradient(#f3e3e0 0 25%,#faf5ef 0 50%) 0 0/56px 56px}
+ repeating-conic-gradient(#f3e3e0 0 25%,#faf5ef 0 50%) 0 0/192px 192px}
 .wrap{position:relative}
 /* marquee */
 .marquee{overflow:hidden;background:#161212;color:#efccd1;border-top:3px solid #a94f60;border-bottom:3px solid #a94f60;transform:rotate(-1.1deg);width:calc(100% - 16px);margin:10px auto}
@@ -249,10 +249,10 @@ body{background:
 .tile .cap{opacity:1;background:linear-gradient(transparent,rgba(22,14,16,.55))}
 .tile .cap em{font-size:24px}
 /* checker + odd bits */
-.filters{background:repeating-conic-gradient(#161212 0 25%,#fffaf4 0 50%) 0 0/28px 28px;border:3px solid #161212;padding:16px;box-shadow:6px 6px 0 #a94f60;transform:rotate(-.5deg)}
-.filters .lbl{background:#fffaf4;padding:2px 10px;border:2px solid #161212;transform:rotate(-2deg)}
-.chip{border:2px solid #161212}
-.count{background:#161212;color:#efccd1;padding:4px 12px;border-radius:99px}
+.filters{background:repeating-conic-gradient(#161212 0 25%,#fffaf4 0 50%) 0 0/128px 128px;border:3px solid #161212;padding:16px;box-shadow:6px 6px 0 #a94f60;transform:rotate(-.5deg)}
+.filters .lbl{background:#fffaf4;padding:2px 10px;border:2px solid #161212;outline:2px solid #fffaf4;transform:rotate(-2deg)}
+.chip{border:2px solid #161212;outline:2px solid #fffaf4}
+.count{background:#161212;color:#efccd1;padding:4px 12px;border-radius:99px;outline:2px solid #fffaf4}
 .quiz{transform:rotate(-.6deg);border:3px solid #161212;box-shadow:10px 10px 0 #a94f60;border-radius:6px}
 .opt{border:2px solid #161212;border-radius:4px}
 .opt:nth-child(odd){transform:rotate(-.5deg)} .opt:nth-child(even){transform:rotate(.5deg)}
@@ -268,7 +268,8 @@ nav .links a:nth-child(odd){transform:rotate(-2deg)} nav .links a:nth-child(even
  .cards{gap:11px}.card .cap{padding:34px 11px 11px}.card .cap h3{font-size:27px}.card .cap p{font-size:10px;letter-spacing:.1em}
  .sticker{width:82px;height:82px;font-size:16px;right:6px;top:-18px}
  .marquee-track{font-size:22px}
- .filters{padding:12px}
+ body{background-size:auto,144px 144px}
+ .filters{padding:12px;background-size:96px 96px}
 }
 @media(prefers-reduced-motion:reduce){.marquee-track{animation:none}.card,.tile{transition:none}}
 /* caveat note on the purple rooftop photo */
