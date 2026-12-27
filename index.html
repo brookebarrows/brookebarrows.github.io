@@ -783,6 +783,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--wine);outline-offse
 .press-card ul{margin:0;padding:0;list-style:none}
 .press-card li{padding:9px 0;border-top:2px dashed var(--line)}
 .press-card li::before{content:"✦ ";color:var(--wine)}
+.press-card.wide{grid-column:1/-1}
+.getty-list{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+.getty-list b{color:var(--ink)}
+.getty-list .credit{display:block;font-size:.92rem}
+@media(max-width:640px){.getty-list{grid-template-columns:1fr}}
 .press-card .go{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:11px 22px;border:2px solid var(--ink);border-radius:999px;background:var(--sand-soft);color:var(--ink);text-decoration:none;font-family:var(--caps);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;box-shadow:3px 3px 0 var(--ink);margin-top:8px}
 @media(max-width:980px){.rd-grid{grid-template-columns:repeat(2,1fr)}.ecosystem{grid-template-columns:1fr}.story-grid{grid-template-columns:1fr;gap:40px}}
 @media(max-width:640px){.routes,.press-cards{grid-template-columns:1fr}.rd-grid{grid-template-columns:1fr}.tl>div{grid-template-columns:1fr;gap:8px;padding:24px 2px}.route{padding:26px 22px}.press-card{padding:26px 22px}.story-photo{aspect-ratio:4/5}}
@@ -1078,6 +1083,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--wine);outline-offse
     <div class="press-card"><h3>Long bio</h3><p>Over eight-plus years independent, Brooke Barrows built an audience of 587K and a career across modeling, brand partnerships, and multimedia creative work. Her practice sits at the intersection of consumer psychology, product innovation, and creative storytelling: she births whole campaign concepts for brands, consults on marketing and product strategy, and is now building companies she intends to own.</p></div>
     <div class="press-card"><h3>Signature topics</h3><ul><li>The psychology of desire and consumer behavior</li><li>The creator-to-founder economy</li><li>Building an audience versus building a business</li><li>Reinvention and personal identity</li><li>Food, pleasure, and sustainable behavioral change</li><li>Creative range as a competitive advantage</li></ul></div>
     <div class="press-card"><h3>Headshots, press kit &amp; speaking</h3><p>Approved headshots, bios, and background are available on request. For interviews, podcasts, panels, and speaking, send the outlet, format, and date.</p><a class="go" href="mailto:inquiries@brookebarrows.com?subject=Press%20%2F%20speaking%20inquiry">Press &amp; speaking inquiries &rarr;</a></div>
+    <div class="press-card wide"><h3>On the record</h3><p>Red-carpet and event appearances photographed for Getty Images.</p><ul class="getty-list"><li><b>Honey Birdette &times; Playboy</b><span class="credit">Photo: Phillip Faraone / Getty Images</span></li><li><b>Billionaire Boss Babe</b> &middot; August 2022<span class="credit">Photo: Paul Archuleta / Getty Images</span></li><li><b>Dorothy Combs Models</b> &middot; July 2022<span class="credit">Photo: Robin L Marshall / Getty Images</span></li><li><b>Torrid event</b><span class="credit">Photo: Joe Scarnici / Getty Images</span></li></ul></div>
   </div>
 </div></section>
 
