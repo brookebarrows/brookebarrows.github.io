@@ -802,6 +802,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--wine);outline-offse
 .case h3{font-family:var(--serif);font-weight:700;font-size:1.6rem;margin:8px 0 10px;line-height:1.15;color:var(--burgundy-deep)}
 .case p{margin:0 0 16px;color:var(--muted)}
 .case .demo{margin:0;padding-top:14px;border-top:2px dashed var(--line);font-family:var(--caps);font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--wine)}
+.case .meta{margin:-2px 0 14px;font-family:var(--caps);font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--wine)}
+.case ul{margin:0 0 16px;padding:0;list-style:none;color:var(--muted)}
+.case li{padding:9px 0;border-top:2px dashed var(--line);display:flex;gap:12px;align-items:baseline}
+.case li::before{content:"✦";color:var(--wine);font-size:.75rem;flex:none}
+.case li b{color:var(--ink);font-weight:600}
 @media(max-width:640px){.cases{grid-template-columns:1fr}.case{padding:26px 22px}}
 
 /* ===== responsive hero flow guard (must stay last) =====
@@ -1059,12 +1064,12 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--wine);outline-offse
 <section id="selected-work" class="work-band"><div class="wrap">
   <p class="eyebrow">Selected Work</p>
   <h2>The work, <em class="wine">from the first spark.</em></h2>
-  <p class="lede">Four flagship case studies across audience building, CPG marketing, fashion campaigns, and venture development.</p>
+  <p class="lede">Four flagship case studies, named and specific: building the @brookebarrows audience, marketing PhatSnax, recurring Fashion Nova Curve campaigns, and developing PopFormula.</p>
   <div class="cases">
-    <article class="case"><span class="num">01</span><h3>Building Brooke Barrows</h3><p>Audience development, personal branding, organic distribution, and monetization &mdash; an audience of 500K+ built on layered, character-driven creative work.</p><p class="demo">Demonstrates &middot; Consumer psychology &amp; marketing</p></article>
-    <article class="case"><span class="num">02</span><h3>PhatSnax</h3><p>Marketing work for a snack company: how a snack brand gets discovered, remembered, and bought, and how product positioning meets consumer behavior at the shelf and on the feed.</p><p class="demo">Demonstrates &middot; CPG experience &amp; commercial strategy</p></article>
-    <article class="case"><span class="num">03</span><h3>Selected fashion campaign</h3><p>Fashion, beauty, and editorial campaign work across the selected collaborations below &mdash; whole concepts, styling, and visual stories built to be remembered, not scrolled past.</p><p class="demo">Demonstrates &middot; Creative execution</p></article>
-    <article class="case"><span class="num">04</span><h3>PopFormula</h3><p>Developed from my personal snacking methodology, PopFormula translates founder insight into a gourmet popcorn brand rethinking the way we snack &mdash; signature density, a proprietary formula, and satisfaction without deprivation. In development ahead of launch.</p><p class="demo">Demonstrates &middot; Entrepreneurial thinking</p></article>
+    <article class="case"><span class="num">01</span><h3>Building Brooke Barrows</h3><p class="meta">@brookebarrows &middot; 500K+ audience</p><p>Audience development, personal branding, organic distribution, and monetization &mdash; an audience of 500K+ built on layered, character-driven creative work across modeling, beauty, fashion, and multimedia storytelling.</p><p class="demo">Demonstrates &middot; Consumer psychology &amp; marketing</p></article>
+    <article class="case"><span class="num">02</span><h3>PhatSnax</h3><p class="meta">Snack company &middot; Marketing</p><p>Marketing for my sister&rsquo;s snack company, PhatSnax &mdash; helping a snack brand get discovered, remembered, and bought, and working out how product positioning meets consumer behavior at the shelf and on the feed.</p><p class="demo">Demonstrates &middot; CPG experience &amp; commercial strategy</p></article>
+    <article class="case"><span class="num">03</span><h3>Fashion Nova Curve</h3><p class="meta">Past campaign work &middot; Recurring curve campaigns</p><p>Recurring campaign work for Fashion Nova Curve across multiple seasons &mdash; not a one-off post, but an ongoing content relationship built around curve fashion.</p><ul><li><span><b>Fall 2020</b> &mdash; curve campaign content for the fall season.</span></li><li><span><b>Dresses, 2021</b> &mdash; campaign content centered on dresses.</span></li><li><span><b>2022</b> &mdash; further recurring curve campaigns.</span></li><li><span><b>Weekly content</b> &mdash; concept, styling, and content creation on a weekly cadence, with insights reporting back on how the content performed.</span></li></ul><p class="demo">Demonstrates &middot; Creative execution, styling &amp; reporting</p></article>
+    <article class="case"><span class="num">04</span><h3>PopFormula</h3><p class="meta">Gourmet popcorn &middot; In development</p><p>Developed from my personal snacking methodology, PopFormula translates founder insight into a gourmet popcorn brand rethinking the way we snack &mdash; signature density, a proprietary formula, and satisfaction without deprivation. In development ahead of launch.</p><p class="demo">Demonstrates &middot; Entrepreneurial thinking</p></article>
   </div>
 </div></section>
 
@@ -1073,7 +1078,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--wine);outline-offse
   <h2>Brands I&rsquo;ve <em>Worked With</em></h2>
   <p class="lede">Selected partnerships across fashion, beauty, wellness, and lifestyle &mdash; <strong>campaigns, shoots, and content with a point of view.</strong></p>
   <div class="brand-grid">
-    <div class="brand-card"><h3>Lounge</h3><p>Loungewear</p></div>
+    <div class="brand-card"><h3>Lounge</h3><p>Loungewear &middot; 2020&ndash;2023</p></div>
     <div class="brand-card"><h3>Pretty<em>Little</em>Thing</h3><p>Fashion</p></div>
     <div class="brand-card"><h3>Forever 21</h3><p>Fashion</p></div>
     <div class="brand-card"><h3>Dia&amp;Co</h3><p>Fashion</p></div>
@@ -1142,7 +1147,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--wine);outline-offse
     <div class="press-card"><h3>Long bio</h3><p>Brooke Barrows is a Los Angeles founder, product developer, and creative strategist with an audience of 500K+ and a career across modeling, brand partnerships, and multimedia creative work. With a background as a dermatology medical assistant, her practice sits at the intersection of consumer psychology, product innovation, and creative storytelling: she births whole campaign concepts for brands, consults on marketing and product strategy, and is developing companies she intends to own &mdash; CODE, a beauty and skin-technology venture in development, and PopFormula, a gourmet popcorn company in development built around signature density and satisfaction without deprivation.</p></div>
     <div class="press-card"><h3>Signature topics</h3><ul><li>The psychology of desire and consumer behavior</li><li>The creator-to-founder economy</li><li>Building an audience versus building a business</li><li>Reinvention and personal identity</li><li>Food, pleasure, and sustainable behavioral change</li><li>Creative range as a competitive advantage</li></ul></div>
     <div class="press-card"><h3>Headshots, press kit &amp; speaking</h3><p>Approved headshots, bios, and background are available on request. For interviews, podcasts, panels, and speaking, send the outlet, format, and date.</p><a class="go" href="mailto:inquiries@brookebarrows.com?subject=Press%20%2F%20speaking%20inquiry">Press &amp; speaking inquiries &rarr;</a></div>
-    <div class="press-card wide"><h3>Television &amp; Media Appearances</h3><p>Selected television and media appearances.</p><ul class="getty-list"><li><b>California news segment</b></li><li><b>Face of Torrid</b></li><li><b>Dr. 90210</b><span class="credit">E! / Netflix</span></li></ul></div>
+    <div class="press-card wide"><h3>Television &amp; Media Appearances</h3><p>Television and media appearances, by year.</p><ul class="getty-list"><li><b>California news &mdash; Wellspring Academy segment</b><span class="credit">2010</span></li><li><b>Face of Torrid</b><span class="credit">Los Angeles &middot; 2016</span></li><li><b>Dr. 90210</b><span class="credit">E! / Netflix &middot; 2020</span></li></ul></div>
     <div class="press-card wide"><h3>On the record</h3><p>Red-carpet and event appearances photographed for Getty Images.</p><ul class="getty-list"><li><b>Honey Birdette &times; Playboy</b><span class="credit">Photo: Phillip Faraone / Getty Images</span></li><li><b>Billionaire Boss Babe</b><span class="credit">Photo: Paul Archuleta / Getty Images</span></li><li><b>Dorothy Combs Models</b><span class="credit">Photo: Robin L Marshall / Getty Images</span></li><li><b>Torrid event</b><span class="credit">Photo: Joe Scarnici / Getty Images</span></li></ul></div>
   </div>
 </div></section>
