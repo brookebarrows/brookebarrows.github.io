@@ -21,7 +21,7 @@ jobs:
           p = 'assets/optimized/group-campaign-desert-glass.jpg'
           im = Image.open(p).convert('RGB')
           print('before', im.size, os.path.getsize(p))
-          im.save(p + '.tmp', quality=72, optimize=True, progressive=True)
+          im.save(p + '.tmp', quality=72, optimize=True, progressive=True, format='JPEG')
           os.replace(p + '.tmp', p)
           print('after', Image.open(p).size, os.path.getsize(p))
           PY
