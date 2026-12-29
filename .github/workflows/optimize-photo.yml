@@ -1,0 +1,36 @@
+name: Optimize group campaign photo
+on:
+  push:
+    branches: [add-group-campaign-photo]
+    paths: ['.github/workflows/optimize-photo.yml']
+permissions:
+  contents: write
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: add-group-campaign-photo
+      - name: Recompress photo to match existing optimized assets
+        run: |
+          python3 -m pip install --quiet Pillow
+          python3 <<'PY'
+          import os
+          from PIL import Image
+          p = 'assets/optimized/group-campaign-desert-glass.jpg'
+          im = Image.open(p).convert('RGB')
+          print('before', im.size, os.path.getsize(p))
+          im.save(p + '.tmp', quality=72, optimize=True, progressive=True)
+          os.replace(p + '.tmp', p)
+          print('after', Image.open(p).size, os.path.getsize(p))
+          PY
+      - name: Commit recompressed photo
+        run: |
+          git config user.name 'brookebarrows'
+          git config user.email 'brookebarrows@users.noreply.github.com'
+          rm .github/workflows/optimize-photo.yml
+          git add -A
+          git status --short
+          git commit -m 'Optimize group campaign photo for web'
+          git push origin HEAD:add-group-campaign-photo
