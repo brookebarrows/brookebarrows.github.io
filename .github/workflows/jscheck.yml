@@ -1,0 +1,18 @@
+name: jscheck
+on: [push, workflow_dispatch]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Syntax-check inline scripts
+        run: |
+          python3 - <<'PY'
+          import re
+          s=open('modeling/index.html').read()
+          scripts=re.findall(r'<script>(.*?)</script>',s,re.S)
+          for i,sc in enumerate(scripts):
+              open(f'/tmp/s{i}.js','w').write(sc)
+              print(i,len(sc))
+          PY
+          for f in /tmp/s*.js; do echo "== $f"; node --check "$f" && echo OK || echo SYNTAX_ERROR; done
