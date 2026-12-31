@@ -1,25 +1,58 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<title>GENESIS — by brooke barrows</title>
-<link rel="canonical" href="https://brookebarrows.com/#entering-the-matrix">
-<meta name="robots" content="noindex">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LVJMLJN7GM"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-LVJMLJN7GM', {send_page_view: false});
-var destination = 'https://brookebarrows.com/#entering-the-matrix';
-var redirected = false;
-function go(){ if (!redirected) { redirected = true; window.location.replace(destination); } }
-gtag('event', 'page_view', {page_location: window.location.href, page_path: '/genesis/', page_title: document.title, event_callback: go, event_timeout: 500});
-window.setTimeout(go, 500);
-</script>
-<noscript><meta http-equiv="refresh" content="0; url=https://brookebarrows.com/#entering-the-matrix"></noscript>
-<style>body{background:#000}</style>
-</head>
-<body></body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <!-- Empty inline icon: stops the browser fetching /favicon.ico, which
+         lives outside the space's routes and fails auth. -->
+    <link rel="icon" href="data:," />
+    <title>Genesis by Brooke Barrows</title>
+    <meta name="description" content="Genesis by Brooke Barrows — identity work for humans, audience editing for creators, and positioning, community growth, and Applied Intelligence internal software for brands. The future is human." />
+    <!-- Typefaces (Italiana / Cormorant Garamond / Jost) are
+         self-hosted from the site's own assets via @font-face in
+         theme.css — no third-party font request, and nothing
+         external can hold first paint hostage on Safari. -->
+    <!-- Instant shell: the black Genesis wordmark paints from the HTML
+         itself, before any JS or CSS arrives, so a slow connection
+         never shows a blank page. React replaces it on mount. -->
+    <style>
+      html { background: #000; }
+      .genesis-shell {
+        min-height: 100svh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        background: #000;
+        color: #fff;
+        font-family: Georgia, "Times New Roman", serif;
+        text-align: center;
+        padding: 24px;
+      }
+      .genesis-shell .word {
+        font-size: clamp(44px, 13vw, 120px);
+        letter-spacing: 0.14em;
+        line-height: 1;
+        text-shadow: 0 0 34px rgba(255, 255, 255, 0.35);
+      }
+      .genesis-shell .by {
+        font-family: system-ui, -apple-system, sans-serif;
+        font-size: 11px;
+        letter-spacing: 0.42em;
+        text-transform: uppercase;
+        opacity: 0.75;
+      }
+    </style>
+    
+  <link rel="stylesheet" crossorigin href="./assets/index-rhr4p8pv.css"><script type="module" crossorigin src="./assets/index-k83gazrr.js"></script></head>
+  <body>
+    <div data-generated-space-root="">
+      <div class="genesis-shell" aria-hidden="true">
+        <div class="word">GENESIS</div>
+        <div class="by">by Brooke Barrows</div>
+      </div>
+    </div>
+  </body>
 </html>
